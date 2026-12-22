@@ -1,5 +1,4 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import FadeIn from './FadeIn';
 
 /* Details come from the resume */
 const EMAIL = 'btech10023.24@bitmesra.ac.in';
@@ -159,10 +158,8 @@ const ContactSection = () => {
   const inputCls = `cs-input w-full rounded-2xl px-4 py-3 text-base font-medium text-[color:var(--cs-ink)] placeholder:text-[color:var(--cs-ink-3)] ${focusRing}`;
 
   return (
-    <section className="cs-root relative z-10 overflow-hidden bg-[#e9edf3] px-5 pb-10 pt-20 sm:px-8 sm:pt-24 md:px-10 md:pt-32">
+    <section id="contact" className="cs-root relative z-10 overflow-hidden bg-[#e9edf3] px-5 pb-10 pt-20 sm:px-8 sm:pt-24 md:px-10 md:pt-28">
       <style>{`
-        @import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap");
-
         .cs-root {
           --cs-ink: #333b4a;
           --cs-ink-2: #5d6779;
@@ -248,20 +245,16 @@ const ContactSection = () => {
       <div className="relative mx-auto max-w-6xl">
         {/* Heading */}
         <div className="mb-12 flex flex-col items-center text-center sm:mb-16">
-          <FadeIn delay={0} y={30}>
-            <h2
-              className="cs-title font-black tracking-tight"
-              style={{ fontSize: 'clamp(3rem, 12vw, 150px)', lineHeight: 1, paddingBottom: '0.08em' }}
-            >
-              Contact
-            </h2>
-          </FadeIn>
-          <FadeIn delay={0.1} y={20}>
-            <p className="mx-auto mt-5 max-w-[54ch] text-sm font-medium leading-relaxed text-[color:var(--cs-ink-2)] sm:text-base">
-              Have a project, an internship or a collaboration in mind? Send me a message and I&rsquo;ll
-              get back to you.
-            </p>
-          </FadeIn>
+          <h2
+            className="cs-title font-black tracking-tight"
+            style={{ fontSize: 'clamp(3rem, 12vw, 150px)', lineHeight: 1, paddingBottom: '0.08em' }}
+          >
+            Contact
+          </h2>
+          <p className="mx-auto mt-5 max-w-[54ch] text-sm font-medium leading-relaxed text-[color:var(--cs-ink-2)] sm:text-base">
+            Have a project, an internship or a collaboration in mind? Send me a message and I&rsquo;ll
+            get back to you.
+          </p>
         </div>
 
         <div className="grid gap-6 lg:grid-cols-[1.05fr_1fr] lg:gap-8">

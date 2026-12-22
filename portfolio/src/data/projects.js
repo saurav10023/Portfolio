@@ -1,14 +1,20 @@
-import btlkhome from '../assets/btlkhome.png';
-import admissions from '../assets/admissions.png';
+import btlkhome from '../assets/bachpan-school/btlkhome.png';
+import admissions from '../assets/bachpan-school/admissions.png';
 
-import home from '../assets/skool-cart-home.png';
-import uniform from '../assets/uniform_sets.png';
-import admin_dashboard from '../assets/admin_dashboard.png';
-import admin_orders from '../assets/admin_orders.png';
+import home from '../assets/school-cart/skool-cart-home.png';
+import uniform from '../assets/school-cart/uniform_sets.png';
+import admin_dashboard from '../assets/school-cart/admin_dashboard.png';
+import admin_orders from '../assets/school-cart/admin_orders.png';
 
-import gfhome from '../assets/gfhome.png';
-import gfadmin from '../assets/gfadmin.png';
-import gffeatured from '../assets/gffeatured.png';
+import bitattendTrack from '../assets/bitattend/01_track_attendance.png';
+import bitattendSkip from '../assets/bitattend/02_skip_planner.png';
+import bitattendCalendar from '../assets/bitattend/03_calendar.png';
+import bitattendCr from '../assets/bitattend/04_cr_studio.png';
+import bitattendTimetable from '../assets/bitattend/05_timetable.png';
+
+import gfhome from '../assets/galaxy-furniture/gfhome.png';
+import gfadmin from '../assets/galaxy-furniture/gfadmin.png';
+import gffeatured from '../assets/galaxy-furniture/gffeatured.png';
 
 /*
   Fields used by ProjectsSection:
@@ -18,7 +24,7 @@ import gffeatured from '../assets/gffeatured.png';
     overview  longer paragraph shown on the BACK of the card
     highlights  four { title, text } items shown on the BACK
     facts     small { label, value } pairs shown on the BACK
-    images    1 to 4 screenshots, shown in the gallery
+    images    1 to 5 screenshots, shown in the gallery
 */
 
 export const projects = [
@@ -61,6 +67,50 @@ export const projects = [
   },
   {
     number: '02',
+    name: 'BitAttend',
+    kind: 'Full-stack mobile & web app',
+    status: { label: 'Live on web', state: 'live' },
+    summary:
+      'A smart college attendance & schedule platform across mobile and web, with holiday-aware skip forecasting, CR schedule sync and AI timetable import.',
+    overview:
+      'Built for real campus attendance rules, BitAttend unifies live daily timetables, holiday-aware skip predictions, a 4-view academic calendar, Class Representative (CR) schedule publishing and a 9-period BIT Mesra quick-slot builder across React Native and React web. It models weighted lecture and lab units, excludes holidays and cancelled classes automatically, and extracts timetables via Gemini Vision.',
+    highlights: [
+      {
+        title: 'Smart Brief & Skip Planner',
+        text: '1-tap marking with live % previews, 6-tier risk warnings, What-If skip simulator and ERP count matching.',
+      },
+      {
+        title: 'Holiday-Aware Calendar',
+        text: 'Month, Week, Day and Agenda views with multi-day event lanes, inline marking and automatic holiday exclusions.',
+      },
+      {
+        title: 'CR Studio & Batch Sync',
+        text: 'Verified CRs publish Draft/Live schedules with lab & elective batch filtering, conflict prompts and Undo/Redo.',
+      },
+      {
+        title: 'BIT Mesra Grid & AI Import',
+        text: '9-period timetable painter with lunch-split block merging, plus Gemini Vision OCR import from photos.',
+      },
+    ],
+    facts: [
+      { label: 'Platforms', value: 'Android, iOS & Web' },
+      { label: 'Design', value: 'Obsidian & Soft Clay' },
+      { label: 'Modules', value: '6 core workflows' },
+    ],
+    stack: ['React Native', 'React 19', 'Node.js', 'Express', 'MongoDB', 'Tailwind', 'Gemini Vision'],
+    liveUrl: 'https://one-campus-snowy.vercel.app/',
+    accent: '#7C8BFF',
+    galleryBg: 'radial-gradient(90% 90% at 85% 50%, #2d3cb4 0%, #1a215c 55%, #0f1233 100%)',
+    images: [
+      bitattendTrack,
+      bitattendSkip,
+      bitattendCalendar,
+      bitattendCr,
+      bitattendTimetable,
+    ],
+  },
+  {
+    number: '03',
     name: 'Bachpan School',
     kind: 'Freelance website',
     status: { label: 'Live', state: 'live' },
@@ -97,7 +147,7 @@ export const projects = [
     images: [btlkhome, admissions],
   },
   {
-    number: '03',
+    number: '04',
     name: 'Galaxy Furniture',
     kind: 'Full-stack catalogue and business manager',
     status: { label: 'In development', state: 'building' },

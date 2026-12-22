@@ -1,14 +1,22 @@
 // src/data/services.js
 // status: 'live' = shipped in production, 'learning' = currently building skills
 
+export const skillTabs = [
+  { id: 'all', label: 'All Skills' },
+  { id: 'web', label: 'Web & Backend' },
+  { id: 'mobile-ai', label: 'Mobile & AI' },
+  { id: 'data-ml', label: 'Data & ML' },
+];
+
 export const services = [
   {
     number: '01',
+    category: 'web',
     name: 'Full-Stack Web Development',
     description:
       'End-to-end MERN applications, built independently from requirements to production deployment and post-launch maintenance.',
     highlights: [
-      'School Cart: live e-commerce platform with real transactions',
+      'School Cart & BitAttend: live platforms serving real users',
       'Modular MVC architecture for clean, scalable code',
     ],
     stack: ['React.js', 'Node.js', 'Express.js', 'MongoDB'],
@@ -17,6 +25,7 @@ export const services = [
   },
   {
     number: '02',
+    category: 'web',
     name: 'Responsive Websites',
     description:
       'Fast, accessible, pixel-clean websites for schools, businesses and institutions that look right on mobile, tablet and desktop.',
@@ -30,12 +39,13 @@ export const services = [
   },
   {
     number: '03',
+    category: 'web',
     name: 'REST API & Backend Design',
     description:
-      'Secure, well-structured backends with proper authentication, role-based access and thoroughly tested endpoints.',
+      'Secure, well-structured backends with proper authentication, role-based access, conflict guards and thoroughly tested endpoints.',
     highlights: [
       '50+ RESTful endpoints across Routes, Controllers and Middleware',
-      'JWT access/refresh rotation, bcrypt, Firebase Phone OTP, Admin/User roles',
+      'JWT rotation, Firebase OTP, CR role verification & audit history',
     ],
     stack: ['JWT', 'bcrypt', 'Firebase', 'Postman'],
     accent: '#A78BFA',
@@ -43,6 +53,7 @@ export const services = [
   },
   {
     number: '04',
+    category: 'web',
     name: 'Payments & E-Commerce',
     description:
       'Checkout flows you can trust: payments, refunds and inventory that stay consistent even when orders fail or get cancelled.',
@@ -56,6 +67,35 @@ export const services = [
   },
   {
     number: '05',
+    category: 'mobile-ai',
+    name: 'Cross-Platform Mobile Apps',
+    description:
+      'Native Android and iOS apps alongside unified React web parity, sharing clean state, caching and responsive design systems.',
+    highlights: [
+      'BitAttend: Android, iOS & Web app with Smoked Obsidian & Soft Clay UI',
+      'Offline-friendly TTL + AsyncStorage cache with inflight deduplication',
+    ],
+    stack: ['React Native', 'React Navigation', 'AsyncStorage', 'Lucide Icons'],
+    accent: '#818CF8',
+    status: 'live',
+  },
+  {
+    number: '06',
+    category: 'mobile-ai',
+    name: 'AI & Vision Workflows',
+    description:
+      'Integrating multimodal AI into practical user flows with structured extraction, editable draft validation and reliable fallbacks.',
+    highlights: [
+      'Gemini Vision OCR extracting timetables & holidays from photos',
+      'Interactive draft review gates & bulk text-parser fallbacks',
+    ],
+    stack: ['Gemini Vision API', 'OCR Parsing', 'REST APIs', 'Draft Validation'],
+    accent: '#34D399',
+    status: 'live',
+  },
+  {
+    number: '07',
+    category: 'data-ml',
     name: 'EDA & Data Analysis',
     description:
       'Turning raw, messy datasets into clear insight: cleaning, profiling, visualising and finding the patterns that matter.',
@@ -68,7 +108,8 @@ export const services = [
     status: 'learning',
   },
   {
-    number: '06',
+    number: '08',
+    category: 'data-ml',
     name: 'Feature Engineering & ML',
     description:
       'Building the features and baseline models that make predictions work, grounded in strong DSA and CS fundamentals.',

@@ -6,13 +6,12 @@ import ContactSection from '../components/Contact';
 
 const Portfolio = () => {
   return (
-    <div className="bg-[#0C0C0C]" style={{ overflowX: 'clip' }}>
-      <div id="home"><HeroSection /></div>
-      <div id="about"><AboutSection /></div>
-      <div id="projects"><ProjectsSection /></div>
-      <div id="skills"><ServicesSection /></div>
-      
-      <div id="contact"><ContactSection /></div>
+    <div className="bg-[#e9edf3]" style={{ overflowX: 'clip' }}>
+      <HeroSection />
+      <AboutSection />
+      <ProjectsSection />
+      <ServicesSection />
+      <ContactSection />
     </div>
   );
 };

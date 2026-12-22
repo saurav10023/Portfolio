@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 
-const LINKS = ['About', 'Projects','Skills' , 'Contact'];
+const LINKS = ['About', 'Projects', 'Skills', 'Contact'];
 
 const focusRing =
   'focus:outline-none focus-visible:ring-2 focus-visible:ring-slate-500/60 focus-visible:ring-offset-2 focus-visible:ring-offset-transparent';
@@ -128,25 +128,19 @@ const Navbar = () => {
           box-shadow: inset 3px 3px 7px var(--nv-lo), inset -3px -3px 7px var(--nv-hi);
         }
 
-        /* Clear liquid glass body */
+        /* Clear frosted glass body */
         .nv-glass {
-          background-color: rgba(255,255,255,.16);
-          -webkit-backdrop-filter: blur(12px) saturate(180%) brightness(1.04);
-          backdrop-filter: blur(12px) saturate(180%) brightness(1.04);
-          border: 1px solid rgba(255,255,255,.55);
+          background-color: rgba(238,242,248,.62);
+          -webkit-backdrop-filter: blur(14px) saturate(160%);
+          backdrop-filter: blur(14px) saturate(160%);
+          border: 1px solid rgba(255,255,255,.65);
           box-shadow:
-            10px 12px 28px -10px rgba(143,157,180,.6),
+            10px 12px 28px -10px rgba(143,157,180,.55),
             -8px -8px 22px -8px rgba(255,255,255,.9),
             inset 0 1px 1px rgba(255,255,255,.95),
-            inset 0 -1px 1px rgba(143,157,180,.3),
-            inset 3px 3px 10px rgba(255,255,255,.35),
-            inset -3px -3px 10px rgba(255,255,255,.18);
+            inset 0 -1px 1px rgba(143,157,180,.25);
         }
-        .nv-glass[data-solid="true"] { background-color: rgba(240,243,248,.5); }
-        /* Real refraction on Chromium desktop. Other browsers keep the clean blur above. */
-        @media (min-width: 768px) and (hover: hover) {
-          .nv-glass { backdrop-filter: blur(6px) url(#nv-liquid) saturate(180%) brightness(1.05); }
-        }
+        .nv-glass[data-solid="true"] { background-color: rgba(238,242,248,.82); }
 
         /* Bright rim: light top-left, soft shadow bottom-right, like a glass edge */
         .nv-rim::before {
@@ -164,15 +158,6 @@ const Navbar = () => {
           .nv-glass { background-color: rgba(236,240,246,.95); }
         }
       `}</style>
-
-      {/* Refraction filter used by the glass body (desktop Chromium only) */}
-      <svg width="0" height="0" style={{ position: 'absolute' }} aria-hidden="true" focusable="false">
-        <filter id="nv-liquid" x="0%" y="0%" width="100%" height="100%" colorInterpolationFilters="sRGB">
-          <feTurbulence type="fractalNoise" baseFrequency="0.008 0.016" numOctaves="2" seed="7" result="noise" />
-          <feGaussianBlur in="noise" stdDeviation="3" result="soft" />
-          <feDisplacementMap in="SourceGraphic" in2="soft" scale="26" xChannelSelector="R" yChannelSelector="G" />
-        </filter>
-      </svg>
 
       {/* One glass body. On mobile it morphs downward to hold the menu. */}
       <div
